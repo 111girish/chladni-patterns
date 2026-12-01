@@ -70,6 +70,8 @@ vector<vector<int>> getSigns ( int width, int height, int n, int m){
   }
   return signs;
 }
+//asking claude for help
+
 
 void printGraph(const vector<vector<int>>& signs){
   for(size_t i=0; i<signs.size(); i++){
