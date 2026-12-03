@@ -1,1 +1,14 @@
-intro.exe
+# compiled programs
+*.exe
+*.out
+*.o
+*.obj
+
+# editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+node_modules/
+.vercel/
+.env
