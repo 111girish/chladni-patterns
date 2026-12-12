@@ -1,8 +1,8 @@
 // Settings: same as the C++ version, change them in one place only.
 const K = 3;              // Hz per unit of sqrt(n^2 + m^2)
-const MAX_MODE = 45;
+const MAX_MODE = 25;
 const MIN_FREQ = K;       // lowest mode (n=0, m=1) sits at exactly K Hz
-const MAX_FREQ = 250;
+const MAX_FREQ = 100;
 
 function createModeTable(maxMode, k) {
   const table = [];
