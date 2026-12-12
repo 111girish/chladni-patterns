@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chladni Patterns</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 24px 16px; color: #1a1a2e; background: #fafafa; }
+  h1 { margin-bottom: 4px; }
+  p { line-height: 1.5; }
+  form { display: flex; gap: 8px; margin: 16px 0; }
+  input { flex: 1; padding: 8px 10px; font-size: 1rem; }
+  button { padding: 8px 16px; font-size: 1rem; cursor: pointer; }
+  #message { min-height: 1.5em; }
+  #message.error { color: #b00020; }
+  canvas { width: 100%; height: auto; background: #fff; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<h1>Chladni Patterns</h1>
+<p>Type a frequency from 3 to 100 Hz to see the nodal lines of the nearest vibration mode. This is an idealized free-edge membrane model, not a simulation of a real plate.</p>
+<form id="form">
+  <input id="freq" type="text" inputmode="decimal" value="11" aria-label="Frequency in Hz">
+  <button type="submit">Draw</button>
+</form>
+<p id="message" aria-live="polite"></p>
+<canvas id="plot" width="600" height="600"></canvas>
+<script src="script.js"></script>
+</body>
+</html>

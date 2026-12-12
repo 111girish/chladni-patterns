@@ -141,7 +141,7 @@ int main() {
     vector<vector<int>> signs = getSigns(WIDTH, HEIGHT, nearest.n, nearest.m);
     printGraph(signs);
     cout << "Nearest mode: n=" << nearest.n << ", m=" << nearest.m
-         << " at " << nearest.frequency << " Hz" << endl;
+          << " at " << nearest.frequency << " Hz" << endl;
     return 0;
   } catch (const exception& e) {
     cerr << "Error: " << e.what() << endl;
